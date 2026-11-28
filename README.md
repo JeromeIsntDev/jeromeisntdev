@@ -25,10 +25,14 @@
 
 ## Projects
 
+[![general-logger](https://github-stats-extended.vercel.app/api/pin?username=jeromeisntdev&repo=jeromeisntdev%2Fgeneral-logger&theme=dark_github_repocard)](https://github.com/jeromeisntdev/general-logger)
+[![Deepism](https://github-stats-extended.vercel.app/api/pin?username=duyean&repo=duyean%2FDigipenGam100&theme=dark_github_repocard)](https://github.com/duyean/DigipenGam100)
+[![Cardinals](https://github-stats-extended.vercel.app/api/pin?username=jeromeisntdev&repo=jeromeisntdev%2FGAM150_Cardinals&theme=dark_github_repocard)](https://github.com/jeromeisntdev/GAM150_Cardinals)
+
 | Project | Description | Tech Stack | Link |
 | ------- | ----------- | ---------- | ---- |
 | Deepism | My first big project in Digipen as part of the Software Engineering Project 1 module. | Using C and a provided Engine, developed Object management and Animation System | [Deepism(GAM100)](https://github.com/duyean/DigipenGam100) |
-| general-logger | An adapted and heavily modified version of a Logger that I had created to be used for a Custom Engine made in Software Engineering Project 3 module. | C++17 to C++26 support, thread-safe, easy to add to any project dynamically, statically or built and modified by the user. | [![general-logger](https://github-stats-extended.vercel.app/api/pin?username=jeromeisntdev&repo=jeromeisntdev%2Fgeneral-logger&theme=dark_github_repocard)](https://github.com/jeromeisntdev/general-logger) |
+| general-logger | An adapted and heavily modified version of a Logger that I had created to be used for a Custom Engine made in Software Engineering Project 3 module. | C++17 to C++26 support, thread-safe, easy to add to any project dynamically, statically or built and modified by the user. |  |
 | Cardinals | The second big project in Digipen as part of the Software Engineering Project 2 module. | Using C++ and a provided Engine, developed a level editor, object architecture with R.A.I.I. and Animation System. | [Cardinals](https://github.com/JeromeIsntDev/GAM150_Cardinals) |
 
 > Portfolio in the works
