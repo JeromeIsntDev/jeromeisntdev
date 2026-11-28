@@ -53,6 +53,7 @@ This repository is licensed under the **MIT License** – see the [LICENSE](LICE
 ## GitHub Stats
 
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=jeromeisntdev)](https://github.com/stats-organization/github-stats-extended)
+[![JeromeIsntDev's GitHub stats](https://github-stats-extended.vercel.app/api?username=jeromeisntdev)](https://github.com/stats-organization/github-stats-extended)
+[![JeromeIsntDev's Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=jeromeisntdev)](https://github.com/stats-organization/github-stats-extended)
 
 
