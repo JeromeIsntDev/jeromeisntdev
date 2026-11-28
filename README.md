@@ -47,7 +47,7 @@ This repository is licensed under the **MIT License** – see the [LICENSE](LICE
 
 ## GitHub Stats
 
-```markdown
+
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=jeromeisntdev&theme=radical)
 ![Most Starred Repos](https://github-readme-stats.vercel.app/api/top-repos?username=jeromeisntdev&theme=radical)
-```
+
