@@ -1,2 +1,53 @@
-# jeromeisntdev
-For profile
+# Hi, I’m JeromeIsntDev (Jerome)
+
+> 
+
+---
+
+## About Me
+
+- **Role:** Student from Digipen; Studying Interactive Media & Game Development (B.A. in Computer Science)
+- **Interests:** Games, Programming & Cool Random Stuff
+
+---
+
+## Skills
+
+| Category | Tools / Languages |
+| -------- | ----------------- |
+| **Programming** | C, C++, C#, Python
+| **Frameworks** | GoogleTest
+| **DevOps** | Jenkins (CI/CD)
+| **Databases** | W.I.P.
+| **Others** | Product/Team Manager (Up to team of 9)
+
+---
+
+## Projects
+
+| Project | Description | Tech Stack | Link |
+| ------- | ----------- | ---------- | ---- |
+| Deepism | My first big project in Digipen as part of the Software Engineering Project 1 module. | Using C and a provided Engine, developed Object management and Animation System | [Deepism(GAM100)](https://github.com/duyean/DigipenGam100) |
+| general-logger | An adapted and heavily modified version of a Logger that I had created to be used for a Custom Engine made in Software Engineering Project 3 module. | C++17 to C++26 support, thread-safe, easy to add to any project dynamically, statically or built and modified by the user. | [jerlogger](https://github.com/JeromeIsntDev/general-logger) |
+| Cardinals | The second big project in Digipen as part of the Software Engineering Project 2 module. | Using C++ and a provided Engine, developed a level editor, object architecture with R.A.I.I. and Animation System. | [Cardinals](https://github.com/JeromeIsntDev/GAM150_Cardinals) |
+
+> Portfolio in the works
+
+---
+
+## Contact
+
+- **Email:** jeromeisntdev@gmail.com
+
+---
+
+## License
+
+This repository is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
+
+## GitHub Stats
+
+```markdown
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=jeromeisntdev&theme=radical)
+![Most Starred Repos](https://github-readme-stats.vercel.app/api/top-repos?username=jeromeisntdev&theme=radical)
+```
