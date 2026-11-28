@@ -28,7 +28,7 @@
 | Project | Description | Tech Stack | Link |
 | ------- | ----------- | ---------- | ---- |
 | Deepism | My first big project in Digipen as part of the Software Engineering Project 1 module. | Using C and a provided Engine, developed Object management and Animation System | [Deepism(GAM100)](https://github.com/duyean/DigipenGam100) |
-| general-logger | An adapted and heavily modified version of a Logger that I had created to be used for a Custom Engine made in Software Engineering Project 3 module. | C++17 to C++26 support, thread-safe, easy to add to any project dynamically, statically or built and modified by the user. | [jerlogger](https://github.com/JeromeIsntDev/general-logger) |
+| general-logger | An adapted and heavily modified version of a Logger that I had created to be used for a Custom Engine made in Software Engineering Project 3 module. | C++17 to C++26 support, thread-safe, easy to add to any project dynamically, statically or built and modified by the user. | [![general-logger](https://github-stats-extended.vercel.app/api/pin?username=jeromeisntdev&repo=jeromeisntdev%2Fgeneral-logger&theme=dark_github_repocard)](https://github.com/jeromeisntdev/general-logger) |
 | Cardinals | The second big project in Digipen as part of the Software Engineering Project 2 module. | Using C++ and a provided Engine, developed a level editor, object architecture with R.A.I.I. and Animation System. | [Cardinals](https://github.com/JeromeIsntDev/GAM150_Cardinals) |
 
 > Portfolio in the works
@@ -48,7 +48,6 @@ This repository is licensed under the **MIT License** – see the [LICENSE](LICE
 ## GitHub Stats
 
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs?username=jeromeisntdev&theme=radical)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=jeromeisntdev)](https://github.com/stats-organization/github-stats-extended)
 
-![Most Starred Repos](https://github-readme-stats.vercel.app/api/top-repos?username=jeromeisntdev&theme=radical)
 
